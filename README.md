@@ -1,3 +1,6 @@
+## About
+* Original repo https://github.com/raylech1986it/bash_utilities - used to show "git dif" command https://www.youtube.com/watch?v=OWS_ETgpLFQ
+
 ## `ps_tree.sh`
 Display the hierarchy of a process and all it's descendants. 
 
